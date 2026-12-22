@@ -1,0 +1,10 @@
+{
+  "description": "Helps students practice TOEIC Reading exams with timed questions, progress tracking, and instant score summaries.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "description": "Manage TOEIC Reading exams, import and edit questions, publish tests, and analyze results with a streamlined dashboard for lecturers.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
